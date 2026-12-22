@@ -3,8 +3,8 @@ Contributors: Johnnie2u
 Donate link: 
 Tags: author, date, metadata, post, home page, remover, entry-meta, css, WP ADRM Pro+ 
 Requires at least: 3.0.1
-Tested up to: 5.6
-Stable tag: 1.0.4
+Tested up to: 7.2
+Stable tag: 1.0.7
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -76,6 +76,10 @@ Yes. Please send me the information your theme author has provided to remove the
 3. Hello World post after WP Author, Date and Meta Remover installation.
 
 == Changelog ==
+
+= 1.0.7 =
+
+* Compatibility update - tested with WordPress 7.2. No functional changes.
 
 = 1.0.1 =
 

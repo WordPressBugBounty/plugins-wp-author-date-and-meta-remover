@@ -3,7 +3,7 @@
  * Plugin Name: WP Author, Date and Meta Remover
  * Plugin URI: http://wpadmrproplus.com
  * Description: Remove post meta data. Just plug and play; it's that easy! <a href="http://wpadmrproplus.com">Get WP ADMR Pro+ for Intelligent Meta Data Control.</a>
- * Version: 1.0.6
+ * Version: 1.0.7
  * Author: Johnnie J. O'Dell Jr.
  * Author URI: http://wpadmrproplus.com/contact-us/
  * License: GPL2
